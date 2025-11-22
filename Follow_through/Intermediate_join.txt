@@ -1,0 +1,1 @@
+These JOINS are the lessons from the COMPOUND_JOIN_CONDITION, IMPLICIT_JOIN_SYNTAX and OUTER_JOIN. I did this file because the exercise is all on the combination of these JOINS

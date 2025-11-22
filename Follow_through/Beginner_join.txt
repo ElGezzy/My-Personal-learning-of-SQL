@@ -1,0 +1,1 @@
+These JOIN are the lessons from the JOINING_MULTIPLE_TABLES, SELF_JOIN and JOINING_ACROSS_DATABASES. I did this file because the exercise is all on the combination of these JOINS
